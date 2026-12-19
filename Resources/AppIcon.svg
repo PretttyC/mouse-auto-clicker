@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tile" x1="150" y1="110" x2="880" y2="920" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#168BFF"/>
+      <stop offset="0.46" stop-color="#3058F6"/>
+      <stop offset="1" stop-color="#3A1CB0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(300 250) rotate(42) scale(610 540)">
+      <stop offset="0" stop-color="#8BF5FF" stop-opacity="0.58"/>
+      <stop offset="0.48" stop-color="#58B6FF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#2A4CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shade" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 900) rotate(-135) scale(760 560)">
+      <stop offset="0" stop-color="#160451" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#160451" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringOuter" x1="300" y1="190" x2="690" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE789"/>
+      <stop offset="0.5" stop-color="#FFB54C"/>
+      <stop offset="1" stop-color="#FF6E63"/>
+    </linearGradient>
+    <linearGradient id="ringInner" x1="380" y1="280" x2="600" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF0B3"/>
+      <stop offset="1" stop-color="#FF9A52"/>
+    </linearGradient>
+    <linearGradient id="cursorFill" x1="500" y1="410" x2="640" y2="790" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.62" stop-color="#FBFCFF"/>
+      <stop offset="1" stop-color="#D7E6FF"/>
+    </linearGradient>
+    <filter id="tileShadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#071347" flood-opacity="0.38"/>
+    </filter>
+    <filter id="warmGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="cursorShadow" x="-50%" y="-40%" width="200%" height="190%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#07104C" flood-opacity="0.52"/>
+    </filter>
+  </defs>
+
+  <!-- macOS-style rounded tile -->
+  <rect x="92" y="88" width="840" height="840" rx="188" fill="#101A5E" filter="url(#tileShadow)"/>
+  <rect x="92" y="88" width="840" height="840" rx="188" fill="url(#tile)"/>
+  <rect x="92" y="88" width="840" height="840" rx="188" fill="url(#glow)"/>
+  <rect x="92" y="88" width="840" height="840" rx="188" fill="url(#shade)"/>
+  <rect x="96" y="92" width="832" height="832" rx="184" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4"/>
+
+  <!-- soft top-left highlight -->
+  <path d="M158 402 C192 292 284 188 406 154" fill="none" stroke="#D9FBFF" stroke-opacity="0.3" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- click pulse -->
+  <g filter="url(#warmGlow)">
+    <circle cx="488" cy="408" r="212" fill="none" stroke="url(#ringOuter)" stroke-width="32"/>
+    <circle cx="488" cy="408" r="132" fill="none" stroke="url(#ringInner)" stroke-width="30"/>
+  </g>
+  <circle cx="488" cy="408" r="59" fill="#FFE38A" fill-opacity="0.22"/>
+  <circle cx="794" cy="278" r="13" fill="#FFE48E"/>
+  <circle cx="250" cy="638" r="10" fill="#FFB35C"/>
+
+  <!-- mouse cursor -->
+  <g transform="translate(488 408) rotate(8) scale(1.34)" filter="url(#cursorShadow)">
+    <path d="M0 0 L0 240 L60 184 L116 300 L174 276 L118 162 L196 162 Z" fill="url(#cursorFill)" stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round"/>
+  </g>
+</svg>

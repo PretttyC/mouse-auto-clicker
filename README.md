@@ -134,7 +134,11 @@ SIGN_IDENTITY="Apple Development: Your Name (XXXXXXXXXX)" ./make_app.sh
 ```text
 .
 ├── Package.swift                  # Swift Package 配置
-├── Resources/Info.plist           # 应用信息与菜单栏模式配置
+├── Resources/
+│   ├── Info.plist                 # 应用信息与菜单栏模式配置
+│   ├── AppIcon.icns               # 应用图标
+│   ├── AppIcon.png                # 1024px 图标预览
+│   └── AppIcon.svg                # 应用图标矢量源文件
 ├── Sources/MouseAutoClicker/
 │   └── main.swift                 # 连点引擎、全局快捷键、录制窗口与菜单栏界面
 ├── make_app.sh                    # 构建、签名、打包脚本
