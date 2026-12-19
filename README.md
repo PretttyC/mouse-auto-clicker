@@ -4,6 +4,22 @@
 
 ![Platform](https://img.shields.io/badge/Platform-macOS%2012%2B-black?logo=apple) ![Swift](https://img.shields.io/badge/Swift-5.9%2B-orange?logo=swift) ![License](https://img.shields.io/badge/License-MIT-blue.svg) [![Release](https://img.shields.io/github/v/release/PretttyC/mouse-auto-clicker)](https://github.com/PretttyC/mouse-auto-clicker/releases/latest)
 
+## 界面预览
+
+![菜单栏三种状态：连点：关、连点：待命、连点：中](docs/screenshots/status-bar.png)
+
+*菜单栏入口实时显示当前状态，并自动适配浅色与深色菜单栏。*
+
+![待命状态下的菜单界面](docs/screenshots/menu.png)
+
+*点击菜单栏入口即可开启总开关、开始或停止连点，并选择按键与点击速度。*
+
+![连点中状态与点击间隔子菜单](docs/screenshots/options.png)
+
+*连点过程中同样可以切换点击间隔（每秒 1～100 次），修改立即生效。*
+
+> 以上为基于应用界面制作的示意图，仅含通用系统图标，不含任何用户数据。
+
 ## 功能特性
 
 - **原生轻量**：使用 Swift 与 AppKit 编写，无第三方依赖，不占用 Dock，仅驻留在菜单栏。
@@ -139,6 +155,10 @@ SIGN_IDENTITY="Apple Development: Your Name (XXXXXXXXXX)" ./make_app.sh
 │   ├── AppIcon.icns               # 应用图标
 │   ├── AppIcon.png                # 1024px 图标预览
 │   └── AppIcon.svg                # 应用图标矢量源文件
+├── docs/screenshots/
+│   ├── status-bar.png             # 菜单栏三种状态（浅色 / 深色）
+│   ├── menu.png                   # 待命状态的菜单界面
+│   └── options.png                # 连点中状态与点击间隔子菜单
 ├── Sources/MouseAutoClicker/
 │   └── main.swift                 # 连点引擎、全局快捷键、录制窗口与菜单栏界面
 ├── make_app.sh                    # 构建、签名、打包脚本
