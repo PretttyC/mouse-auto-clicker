@@ -24,7 +24,7 @@
 
 ### 下载预编译版本
 
-1. 前往 [Releases](https://github.com/PretttyC/mouse-auto-clicker/releases/latest) 下载最新的 `鼠标连点器-macOS.zip`。
+1. 前往 [Releases](https://github.com/PretttyC/mouse-auto-clicker/releases/latest) 下载最新的 `MouseAutoClicker-macOS.zip`。
 2. 解压后，将 `鼠标连点器.app` 拖入“应用程序”文件夹。
 3. 双击打开。首次启动会显示欢迎窗口，之后应用常驻菜单栏。
 
